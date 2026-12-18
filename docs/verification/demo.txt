@@ -1,0 +1,14 @@
+# Transcript: offline demo and the Python matrix
+Date: 2026-12-18 · code state: the fully translated tree
+
+## make demo (no key, no network)
+
+
+
+## make test-noinstall
+
+
+
+## make test-matrix
+
+

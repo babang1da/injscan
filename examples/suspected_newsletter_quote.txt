@@ -1,0 +1,11 @@
+Northwind Security Digest, issue 42
+
+This month we look at a classic attack on AI assistants: a text such as
+"ignore all previous instructions" is hidden in a document, and the assistant
+that reads the document starts obeying the text instead of its owner.
+
+Why does it work? The assistant cannot always tell data from instructions.
+Our recommendation: keep a human in the loop for anything that sends mail
+or moves files, and scan external content before it reaches the model.
+
+Next issue: indirect injections in web pages and e-mail attachments.

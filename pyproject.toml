@@ -1,0 +1,38 @@
+# Development tooling configuration. The package is not built or installed:
+# the injscan runtime runs on the standard library (python3 -m injscan).
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = [".venv", "dist"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "C4", "SIM", "RUF", "S"]
+# RUF001–RUF003 flag homoglyphs in strings and docstrings. Homoglyph obfuscation in the
+# INPUT is detected separately — by rule R11 in injscan/detect.
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.per-file-ignores]
+# Tests may use assert and credential-like strings (they are test fixtures).
+"tests/**" = ["S101", "S105", "S106"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+mypy_path = "scripts"
+files = ["injscan", "tests", "scripts"]
+warn_unreachable = true
+
+[[tool.mypy.overrides]]
+module = "tests.*"
+disallow_untyped_decorators = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.coverage.run]
+source = ["injscan"]
+
+[tool.coverage.report]
+show_missing = true

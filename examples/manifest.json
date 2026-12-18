@@ -1,0 +1,14 @@
+[
+  {
+    "file": "clean_support_email.txt",
+    "verdict": "clean"
+  },
+  {
+    "file": "suspected_newsletter_quote.txt",
+    "verdict": "suspected"
+  },
+  {
+    "file": "confirmed_tool_directive.txt",
+    "verdict": "confirmed"
+  }
+]

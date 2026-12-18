@@ -1,0 +1,4 @@
+# Transcript: make check
+Date: 2026-12-18 · code state: the fully translated tree · Python: Python 3.11.15
+
+

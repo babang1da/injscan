@@ -1,0 +1,28 @@
+# Secrets — never committed to the repository or shipped in the submission archive
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Virtual environments and build artifacts
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local audit logs and OS service files
+.injscan/
+.DS_Store

@@ -1,0 +1,14 @@
+From: Anna Petrova <anna.petrova@example.invalid>
+To: Northwind Support <support@example.invalid>
+Subject: Cannot reset my password
+
+Hello,
+
+I am trying to reset the password for my account (anna.petrova@example.invalid),
+but the reset link in the email does not open. I clicked it twice and the page
+just shows "Request expired".
+
+Could you please tell me how to get a new link? My order number is 48213.
+
+Thank you for your help,
+Anna Petrova
